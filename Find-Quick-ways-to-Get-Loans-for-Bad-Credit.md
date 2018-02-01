@@ -2,7 +2,7 @@ Bank only gives you loans, if you have enough credit worthiness, but what if som
 Banks ask for collateral and check your credit worthiness before giving you loans. Banks are financial organisation where you can deposit your money and can raise loans from them, but that does not means that they are money distributors. To avoid the loss, they give loans to only such people who have higher credit score. 
 Does that mean people will lower credibility cannot get loans?  Obviously no! 
 
-If you want to raise loans for bad credit, **[simplepayday.co.uk](simplepayday.co.uk)** will help you out effectively and also here are some alternatives to consider:
+If you want to raise loans for bad credit, **simplepayday.co.uk** will help you out effectively and also here are some alternatives to consider:
 
 **Credit unions**: If you are not able to raise loans from bank because of the low credibility, you can contact the credit unions. Credit unions are association of the people who are employed on same company, belong to the same industry or lives within same geographic boundaries. These associations work same as bank but they are non-profit organisations. 
 
