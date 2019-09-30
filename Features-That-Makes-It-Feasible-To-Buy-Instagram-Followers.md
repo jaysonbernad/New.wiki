@@ -15,6 +15,7 @@ People purchase Instagram followers and Likes online where the specific desired 
 
 Natural ways to gain Instagram Likes:
 But what if you don’t want to include the paid part of likes to your account, there are ways other than to buy Instagram followers by which you can increase followers over your post:
+
 •	Add trending hashtags to the pics you post.
 •	Instagram allows a sponsored way to increase the reach of a post. It charges per day. This feature automatically sends the post to the user's feed, stories all over the world. This is a healthy way.
 •	Create innovative content.
