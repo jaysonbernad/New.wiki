@@ -1,6 +1,6 @@
-Poor blood circulation can affect anyone who has a sedentary lifestyle. But circulation tends to deteriorate with age. Poor blood circulation in old age can lead to diseases which affect mobility. But is it an inevitable thing? Is it something you should just accept as a part of old age? Certainly not!
+Poor blood circulation can affect anyone who has a sedentary lifestyle. But circulation tends to deteriorate with age. Poor blood circulation in old age can lead to diseases that affect mobility. But is it an inevitable thing? Is it something you should just accept as a part of old age? Certainly not!
 
-With the right diet and lifestyle habits, you can keep those blood vessels circulating just as they were when you were younger. Going out and exercising is a crucial activity to improve blood circulation. If you feel that working out will be too hard on your body, adopt yoga for a more relaxed approach. 
+With the right diet and lifestyle habits, you can keep those blood vessels circulating just as they were when you were younger. Going out and exercising is a crucial activity to [improve blood circulation](https://rocketmannaturals.com/). If you feel that working out will be too hard on your body, adopt yoga for a more relaxed approach. 
 
 Yoga poses you should try
 
@@ -24,7 +24,7 @@ This pose will compress and release the veins in your legs for improved circulat
 2.	Now slowly start spreading your legs apart. 
 3.	Turn your right feet such that the toes face the outside of the mat.
 4.	The other feet should face inward.
-5.	The body should not turn. It should remain in the centre and face the front.
+5.	The body should not turn. It should remain in the center and face the front.
 6.	Move towards your right knee, making a right angle. Now, look toward your right.
 7.	Arms should be parallel to the ground. 
 8.	Repeat the same steps for the other side.
